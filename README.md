@@ -29,6 +29,7 @@ Como o Sistema Funciona:
         População municipios brasileiros: https://www.ibge.gov.br/estatisticas/sociais/populacao/9103-estimativas-de-populacao.html
 
         Conversão .CSV para .JSON: https://www.convertcsv.com/csv-to-json.htm
+        ´´´´mermaid
 
         flowchart TD
     A([Início]) --> B[Usuário seleciona fonte de dados]
@@ -43,6 +44,6 @@ Como o Sistema Funciona:
     I --> J[Calcula métricas de conformidade]
     J --> K[Renderiza gráficos comparativos na UI]
     K --> L([Fim])
-
+        ´´´´
         
         
