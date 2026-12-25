@@ -93,7 +93,9 @@ class node_home_page,node_about_page,node_contact_page,node_help_page toneBlue
 class node_first_digit_analysis_page,node_first_two_digit_analysis_page,node_second_digit_analysis_page toneAmber
 class node_first_digit_analyzer,node_first_two_digit_analyzer,node_second_digit_analyzer,node_rest_countries_api toneMint
 class node_visitor toneIndigo
+```
 
+```mermaid
 erDiagram
     FONTE_DADOS ||--o{ REGISTRO_BRUTO : fornece
     REGISTRO_BRUTO ||--|| ANALISE_DIGITO : processa
