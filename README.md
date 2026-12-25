@@ -93,5 +93,5 @@ class node_first_digit_analysis_page,node_first_two_digit_analysis_page,node_sec
 class node_first_digit_analyzer,node_first_two_digit_analyzer,node_second_digit_analyzer,node_rest_countries_api toneMint
 class node_visitor toneIndigo
 
-`´´        
+```        
         
