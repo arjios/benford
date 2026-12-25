@@ -94,5 +94,35 @@ class node_first_digit_analysis_page,node_first_two_digit_analysis_page,node_sec
 class node_first_digit_analyzer,node_first_two_digit_analyzer,node_second_digit_analyzer,node_rest_countries_api toneMint
 class node_visitor toneIndigo
 
+erDiagram
+    FONTE_DADOS ||--o{ REGISTRO_BRUTO : fornece
+    REGISTRO_BRUTO ||--|| ANALISE_DIGITO : processa
+    ANALISE_DIGITO }o--|| RELATORIO_CONFORMIDADE : compoe
+
+    FONTE_DADOS {
+        string id
+        string nome "Ex: REST Countries, Acoes, Terremotos"
+        string tipo "API | Simulado | Personalizado"
+    }
+
+    REGISTRO_BRUTO {
+        float valor_original
+        int primeiro_digito "1 a 9"
+    }
+
+    ANALISE_DIGITO {
+        int digito "1 a 9"
+        int contagem_observada
+        float percentual_observado
+        float percentual_benford "log10(1 + 1/d)"
+        float desvio
+    }
+
+    RELATORIO_CONFORMIDADE {
+        int total_amostras
+        float indice_conformidade
+        string status_validacao
+    }
+
 ```        
         
