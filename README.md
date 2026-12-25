@@ -30,7 +30,7 @@ Como o Sistema Funciona:
 
         Conversão .CSV para .JSON: https://www.convertcsv.com/csv-to-json.htm
         
-        ```mermaid
+        ```
         flowchart TD
     A([Início]) --> B[Usuário seleciona fonte de dados]
     B --> C{Tipo de Fonte}
